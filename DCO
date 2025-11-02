@@ -1,0 +1,9 @@
+Developer Certificate of Origin
+Version 1.1
+
+By making a contribution, you certify that:
+(1) The contribution was created by you or you have the right to submit it.
+(2) You license the contribution under the project's license.
+(3) You are authorized to submit it.
+
+Sign your commits with: git commit -s
